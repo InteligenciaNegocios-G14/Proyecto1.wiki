@@ -18,7 +18,6 @@ La aplicación de diferentes algoritmos de clasificación se realiza en el mismo
 
 ## **Seccion 4 - Resultados** 
 Los resultados de cada uno de los algoritmos se encuentra en el mismo notebook, después de la ejecución de cada respectivo algoritmo. [proyecto1](https://github.com/InteligenciaNegocios-G14/Proyecto1/blob/main/Proyeto1.ipynb). Adicionalmente, para el análisis de palabras seleccionadas para identificar noticias falsas, se realizo un análisis de las palabras mas importantes en las noticias. Se utilizo el siguiente proceso 
-------
 
 
 (Obtener las palabras del vectorizador TF-IDF)
@@ -50,6 +49,9 @@ Palabra  Importancia
 34846   podemos     0.016390
 
  **# TERMINAR** 
+Los datos de prueba compartidos se encuentran en el siguiente archivo 
+# TERMINAR 
+Adicionalmente, se tiene un video en el cual se explica el proyecto y los resultados. 
 
 ## **Sección 5. Trabajo en equipo**
 ### Reparticion de puntos: Los 100 puntos se repartieron de la siguiente manera 
