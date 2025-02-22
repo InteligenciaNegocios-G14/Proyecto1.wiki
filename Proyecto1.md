@@ -1,6 +1,9 @@
 Miembros del grupo 
+
 Mateo Rincon- 202221402
+
 Nicolas Arango- 202220342
+
 Amalia Carbonell- 202122079
 
 
@@ -13,8 +16,40 @@ Esta parte del proyecto se encuentra en el Jupiter Notebook [proyecto1](https://
 ## **Seccion 3 - Modelado y evaluación**
 La aplicación de diferentes algoritmos de clasificación se realiza en el mismo notebook mencionado anteriormente: [proyecto1](https://github.com/InteligenciaNegocios-G14/Proyecto1/blob/main/Proyeto1.ipynb). En este archivo se presentan las métricas de resultados para cada unos de los algoritmos. 
 
-## **Seccion 4 - Resultados**
-Los resultados de cada uno de los algoritmos se encuentra en el mismo notebook, después de la ejecución de cada respectivo algoritmo. [proyecto1](https://github.com/InteligenciaNegocios-G14/Proyecto1/blob/main/Proyeto1.ipynb). Adicionalmente, **# TERMINAR** 
+## **Seccion 4 - Resultados** 
+Los resultados de cada uno de los algoritmos se encuentra en el mismo notebook, después de la ejecución de cada respectivo algoritmo. [proyecto1](https://github.com/InteligenciaNegocios-G14/Proyecto1/blob/main/Proyeto1.ipynb). Adicionalmente, para el análisis de palabras seleccionadas para identificar noticias falsas, se realizo un análisis de las palabras mas importantes en las noticias. Se utilizo el siguiente proceso 
+------
+
+
+(Obtener las palabras del vectorizador TF-IDF)
+feature_names = tfidf.get_feature_names_out()
+
+(Obtener la importancia de cada palabra en el árbol de decisión)
+importances = arbol.feature_importances_
+
+(Crear un DataFrame para visualizar los resultados)
+word_importance = pd.DataFrame({'Palabra': feature_names, 'Importancia': importances})
+
+(Ordenar de mayor a menor importancia)
+word_importance = word_importance.sort_values(by='Importancia', ascending=False)
+
+(Mostrar las 10 palabras más importantes) 
+print(word_importance.head(10))
+Este codigo dio como resultado los siguientes valores 
+
+Palabra  Importancia
+33931       per     0.112910
+19077      equo     0.080640
+17321    eajpnv     0.069678
+7789        bng     0.048935
+31331   narbona     0.047637
+8688    canaria     0.027700
+40056      rita     0.022421
+31247    mónica     0.017508
+8691   canarias     0.016584
+34846   podemos     0.016390
+
+ **# TERMINAR** 
 
 ## **Sección 5. Trabajo en equipo**
 ### Reparticion de puntos: Los 100 puntos se repartieron de la siguiente manera 
