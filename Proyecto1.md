@@ -37,15 +37,25 @@ print(word_importance.head(10))
 Este codigo dio como resultado los siguientes valores 
 
 Palabra  Importancia
+
 33931       per     0.112910
+
 19077      equo     0.080640
+
 17321    eajpnv     0.069678
+
 7789        bng     0.048935
+
 31331   narbona     0.047637
+
 8688    canaria     0.027700
+
 40056      rita     0.022421
+
 31247    mónica     0.017508
+
 8691   canarias     0.016584
+
 34846   podemos     0.016390
 
  **# TERMINAR** 
