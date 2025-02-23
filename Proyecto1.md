@@ -34,29 +34,51 @@ word_importance = word_importance.sort_values(by='Importancia', ascending=False)
 
 (Mostrar las 10 palabras más importantes) 
 print(word_importance.head(10))
-Este codigo dio como resultado los siguientes valores 
+Este codigo dio como resultado los siguientes valores
 
-Palabra  Importancia
+Palabra	Importancia
 
-33931       per     0.112910
+equo	-12.840344
 
-19077      equo     0.080640
+eajpnv	-11.138856
 
-17321    eajpnv     0.069678
+bng	-10.974469
 
-7789        bng     0.048935
+podemos	10.200223
 
-31331   narbona     0.047637
+vers	-8.231349
 
-8688    canaria     0.027700
+erc	8.004956
 
-40056      rita     0.022421
+sánchez	7.732679
 
-31247    mónica     0.017508
+canaria	-7.706493
 
-8691   canarias     0.016584
+narbona	-7.579319
 
-34846   podemos     0.016390
+calviño	-6.873507
+
+prieto	-6.525604
+
+canarias	-6.389590
+
+gallardo	-6.388974
+
+per	-6.286814
+
+boluarte	-6.256526
+
+pnc	-6.024917
+
+compromís	5.578727
+
+iu	5.256637
+
+cura	-5.252350
+
+david	-5.233566
+
+Estas son las 20 palabras mas relevantes, tanto para las noticias falsas como para las noticias verdaderas. Si el valor es negativo muestra la importancia de la palabra en las noticias negativas y si la importancia es positiva muestra la importancia en las noticias positivas. 
 
  **# TERMINAR** 
 Los datos de prueba compartidos se encuentran en el siguiente archivo 
