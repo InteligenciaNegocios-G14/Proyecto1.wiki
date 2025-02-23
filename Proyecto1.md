@@ -81,9 +81,8 @@ david	-5.233566
 Estas son las 20 palabras mas relevantes, tanto para las noticias falsas como para las noticias verdaderas. Si el valor es negativo muestra la importancia de la palabra en las noticias negativas y si la importancia es positiva muestra la importancia en las noticias positivas. 
 
  **# TERMINAR** 
-Los datos de prueba compartidos se encuentran en el siguiente archivo 
-# TERMINAR 
-Adicionalmente, se tiene un video en el cual se explica el proyecto y los resultados. 
+Los datos de prueba compartidos se encuentran en el siguiente archivo. 
+Adicionalmente, se tiene un video en el cual se explica el proyecto y los resultados, se puede ver a través de este link https://youtu.be/vSdYXY7H6Ic
 
 ## **Sección 5. Trabajo en equipo**
 ### Reparticion de puntos: Los 100 puntos se repartieron de la siguiente manera 
